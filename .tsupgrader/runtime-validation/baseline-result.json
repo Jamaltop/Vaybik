@@ -1,0 +1,172 @@
+{
+  "planHash": "15e908702d7c190c913c76b17519379b6e40c46289e0f7109d1d64de374e9e43",
+  "phase": "baseline",
+  "recordedAtUtc": "2026-12-07T22:41:01.0204021Z",
+  "retryCount": 0,
+  "resetBaseline": true,
+  "complete": true,
+  "result": {
+    "setupSucceeded": true,
+    "setupDurationMs": 0,
+    "setupFailureOutput": null,
+    "assertions": [
+      {
+        "name": "production-build",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "npm warn Unknown env config \u0022scripts-prepend-node-path\u0022. This will stop working in the next major version of npm.\r\n\r\n\u003E next-2@0.1.0 build\r\n\u003E next build\r\n\r\n   \u25B2 Next.js 15.5.4\r\n\r\n   Creating an optimized production build ...\r\n \u2713 Compiled successfully in 2.0s\r\n   Linting and checking validity of types ...\r\n   Collecting page data ...\r\n   Generating static pages (0/5) ...\r\n   Generating static pages (1/5) \r\n   Generating static pages (2/5) \r\n   Generating static pages (3/5) \r\n \u2713 Generating static pages (5/5)\r\n   Finalizing page optimization ...\r\n   Collecting build traces ...\r\n\r\nRoute (app)                                 Size  First Load JS\r\n\u250C \u25CB /                                    21.1 kB         218 kB\r\n\u2514 \u25CB /_not-found                            993 B         103 kB\r\n\u002B First Load JS shared by all             102 kB\r\n  \u251C chunks/255-4efeec91c7871d79.js       45.7 kB\r\n  \u251C chunks/4bd1b696-c023c6e3521b1417.js  54.2 kB\r\n  \u2514 other shared chunks (total)             2 kB\r\n\r\n\r\n\u25CB  (Static)  prerendered as static content\r\n\r\n",
+        "durationMs": 18096
+      },
+      {
+        "name": "tests-pass",
+        "kind": "process",
+        "verificationMethod": "test-results",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "npm warn Unknown env config \u0022scripts-prepend-node-path\u0022. This will stop working in the next major version of npm.\r\n\r\n\u003E next-2@0.1.0 test\r\n\u003E node --test tests/game-image-assets.test.mjs\r\n\r\n\u2714 the logo and game-card image assets are present (2.0475ms)\r\n\u2139 tests 1\r\n\u2139 suites 0\r\n\u2139 pass 1\r\n\u2139 fail 0\r\n\u2139 cancelled 0\r\n\u2139 skipped 0\r\n\u2139 todo 0\r\n\u2139 duration_ms 78.5195\r\n",
+        "durationMs": 466,
+        "testResults": {
+          "testFramework": "unknown",
+          "runnerDetectedFrom": "none",
+          "testsTotal": 0,
+          "testsPassed": 0,
+          "testsFailed": 0,
+          "testsSkipped": 0,
+          "parseFailed": true
+        }
+      },
+      {
+        "name": "biome-check",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": false,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 1,
+        "outputSample": "npm warn Unknown env config \u0022scripts-prepend-node-path\u0022. This will stop working in the next major version of npm.\r\n\r\n\u003E next-2@0.1.0 lint\r\n\u003E biome check\r\n\r\nsrc\\shared\\ui\\shadcn\\accordion.tsx:3:8 lint/style/useImportType  FIXABLE  \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\r\n\r\n  ! All these imports are only used as types.\r\n  \r\n    1 \u2502 \u0022use client\u0022\r\n    2 \u2502 \r\n  \u003E 3 \u2502 import * as React from \u0022react\u0022\r\n      \u2502        ^^^^^^^^^^^^^^^^^^^^^^^\r\n    4 \u2502 import * as AccordionPrimitive from \u0022@radix-ui/react-accordion\u0022\r\n    5 \u2502 import { ChevronDownIcon } from \u0022lucide-react\u0022\r\n  \r\n  i Importing the types with import type ensures that they are removed by the compilers and avoids loading unnecessary modules.\r\n  \r\n  i Safe fix: Use import type.\r\n  \r\n    3 \u2502 import\u00B7type\u00B7*\u00B7as\u00B7React\u00B7from\u00B7\u0022react\u0022\r\n      \u2502        \u002B\u002B\u002B\u002B\u002B                       \r\n\r\nsrc\\shared\\ui\\shadcn\\alert.tsx:1:8 lint/style/useImportType  FIXABLE  \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\r\n\r\n  ! All these imports are only used as types.\r\n  \r\n  \u003E 1 \u2502 import * as React from \u0022react\u0022\r\n      \u2502        ^^^^^^^^^^^^^^^^^^^^^^^\r\n    2 \u2502 import { cva, type VariantProps } from \u0022class-variance-authority\u0022\r\n    3 \u2502 \r\n  \r\n  i Importing the types with import type ensures that they are removed by the compilers and avoids loading unnecessary modules.\r\n  \r\n  i Safe fix: Use import type.\r\n  \r\n    1 \u2502 import\u00B7type\u00B7*\u00B7as\u00B7React\u00B7from\u00B7\u0022react\u0022\r\n      \u2502        \u002B\u002B\u002B\u002B\u002B                       \r\n\r\nsrc\\shared\\ui\\shadcn\\textarea.tsx:1:8 lint/style/useImportType  FIXABLE  \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\r\n\r\n  ! All these imports are only used as types.\r\n  \r\n  \u003E 1 \u2502 import * as React from \u0022react\u0022\r\n      \u2502        ^^^^^^^^^^^^^^^^^^^^^^^\r\n    2 \u2502 \r\n    3 \u2502 import { cn } from \u0022@/shared/lib/cn\u0022\r\n  \r\n  i Importing the types with import type ensures that they are removed by the compilers and avoids loading unnecessary modules.\r\n  \r\n  i Safe fix: Use import type.\r\n  \r\n    1 \u2502 import\u00B7type\u00B7*\u00B7as\u00B7React\u00B7from\u00B7\u0022react\u0022\r\n      \u2502        \u002B\u002B\u002B\u002B\u002B                       \r\n\r\nsrc\\shared\\ui\\shadcn\\toggle-group.tsx:5:8 lint/style/useImportType  FIXABLE  \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\r\n\r\n  ! All these imports are only used as types.\r\n  \r\n    3 \u2502 import * as React from \u0022react\u0022\r\n    4 \u2502 import * as ToggleGroupPrimitive from \u0022@radix-ui/react-toggle-group\u0022\r\n  \u003E 5 \u2502 import { type VariantProps } from \u0022class-variance-authority\u0022\r\n      \u2502        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n    6 \u2502 \r\n    7 \u2502 import { cn } from \u0022@/shared/lib/cn\u0022\r\n  \r\n  i Importing the types with import type ensures that they are removed by the compilers and avoids loading unnecessary modules.\r\n  \r\n  i Safe fix: Use import type.\r\n  \r\n     3  3 \u2502   import * as React from \u0022react\u0022\r\n     4  4 \u2502   import * as ToggleGroupPrimitive from \u0022@radix-ui/react-toggle-group\u0022\r\n     5    \u2502 - import\u00B7{\u00B7type\u00B7VariantProps\u00B7}\u00B7from\u00B7\u0022class-variance-authority\u0022\r\n        5 \u2502 \u002B import\u00B7type\u00B7{\u00B7VariantProps\u00B7}\u00B7from\u00B7\u0022class-variance-authority\u0022\r\n     6  6 \u2502   \r\n     7  7 \u2502   import { cn } from \u0022@/shared/lib/cn\u0022\r\n  \r\n\r\nsrc\\shared\\ui\\shadcn\\toggle.tsx:3:8 lint/style/useImportType  FIXABLE  \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\r\n\r\n  ! All these imports are only used as types.\r\n  \r\n    1 \u2502 \u0022use client\u0022\r\n    2 \u2502 \r\n  \u003E 3 \u2502 import * as React from \u0022react\u0022\r\n      \u2502        ^^^^^^^^^^^^^^^^^^^^^^^\r\n    4 \u2502 import * as TogglePrimitive from \u0022@radix-ui/react-toggle\u0022\r\n    5 \u2502 import { cva, type VariantProps } from \u0022class-variance-authority\u0022\r\n  \r\n  i Importing the types with import type ensures that they are removed by the compilers and avoids loading unnecessary modules.\r\n  \r\n  i Safe fix: Use import type.\r\n  \r\n    3 \u2502 import\u00B7type\u00B7*\u00B7as\u00B7React\u00B7from\u00B7\u0022react\u0022\r\n      \u2502        \u002B\u002B\u002B\u002B\u002B                       \r\n\r\nsrc\\shared\\ui\\shadcn\\tooltip.tsx:3:8 lint/style/useImportType  FIXABLE  \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\r\n\r\n  ! All these imports are only used as types.\r\n  \r\n    1 \u2502 \u0022use client\u0022\r\n    2 \u2502 \r\n  \u003E 3 \u2502 import * as React from \u0022react\u0022\r\n      \u2502        ^^^^^^^^^^^^^^^^^^^^^^^\r\n    4 \u2502 import * as TooltipPrimitive from \u0022@radix-ui/react-tooltip\u0022\r\n    5 \u2502 \r\n  \r\n  i Importing the types with import type ensures that they are removed by the compilers and avoids loading unnecessar\n\u2026[truncated]",
+        "durationMs": 586
+      },
+      {
+        "name": "home-page-responds",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!DOCTYPE html\u003E\u003Chtml lang=\u0022ru\u0022 class=\u0022scroll-smooth\u0022\u003E\u003Chead\u003E\u003Cmeta charSet=\u0022utf-8\u0022/\u003E\u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022image\u0022 imageSrcSet=\u0022/_next/image?url=%2Fimages%2Factivity-playstation.jpg\u0026amp;w=384\u0026amp;q=75 384w, /_next/image?url=%2Fimages%2Factivity-playstation.jpg\u0026amp;w=640\u0026amp;q=75 640w, /_next/image?url=%2Fimages%2Factivity-playstation.jpg\u0026amp;w=750\u0026amp;q=75 750w, /_next/image?url=%2Fimages%2Factivity-playstation.jpg\u0026amp;w=828\u0026amp;q=75 828w, /_next/image?url=%2Fimages%2Factivity-playstation.jpg\u0026amp;w=1080\u0026amp;q=75 1080w, /_next/image?url=%2Fimages%2Factivity-playstation.jpg\u0026amp;w=1200\u0026amp;q=75 1200w, /_next/image?url=%2Fimages%2Factivity-playstation.jpg\u0026amp;w=1920\u0026amp;q=75 1920w, /_next/image?url=%2Fimages%2Factivity-playstation.jpg\u0026amp;w=2048\u0026amp;q=75 2048w, /_next/image?url=%2Fimages%2Factivity-playstation.jpg\u0026amp;w=3840\u0026amp;q=75 3840w\u0022 imageSizes=\u0022(max-width: 1024px) 100vw, 42vw\u0022/\u003E\u003Clink rel=\u0022stylesheet\u0022 href=\u0022/_next/static/css/app/layout.css?v=1796683260742\u0022 data-precedence=\u0022next_static/css/app/layout.css\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022script\u0022 fetchPriority=\u0022low\u0022 href=\u0022/_next/static/chunks/webpack.js?v=1796683260742\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/main-app.js?v=1796683260742\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/app-pages-internals.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/app/layout.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/app/page.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cmeta name=\u0022theme-color\u0022 content=\u0022#FAF7F2\u0022/\u003E\u003Cmeta name=\u0022color-scheme\u0022 content=\u0022light\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/polyfills.js\u0022 noModule=\u0022\u0022\u003E\u003C/script\u003E\u003C/head\u003E\u003Cbody class=\u0022__variable_d8518d __variable_014e29 __variable_5f34dc bg-[#FAF7F2] text-[#231A13] antialiased\u0022\u003E\u003Cdiv hidden=\u0022\u0022\u003E\u003C!--$?--\u003E\u003Ctemplate id=\u0022B:0\u0022\u003E\u003C/template\u003E\u003C!--/$--\u003E\u003C/div\u003E\u003Cdiv class=\u0022relative flex min-h-screen flex-col overflow-x-clip bg-[#FAF7F2] text-[#231A13]\u0022\u003E\u003Cdiv role=\u0022dialog\u0022 aria-modal=\u0022true\u0022 aria-label=\u0022Welcome to Vaybik\u0022 class=\u0022fixed inset-0 z-[100] flex min-h-dvh flex-col items-center justify-center overflow-hidden bg-[#FAF7F2] px-6 text-center\u0022 style=\u0022opacity:1\u0022\u003E\u003Ccanvas class=\u0022pointer-events-none absolute inset-0 z-0\u0022\u003E\u003C/canvas\u003E\u003Cdiv aria-hidden=\u0022true\u0022 class=\u0022pointer-events-none absolute inset-0 z-0\u0022\u003E\u003Cdiv class=\u0022absolute inset-0 vaybik-grid-bg opacity-35 [mask-image:radial-gradient(circle_at_center,#000_25%,transparent_80%)]\u0022\u003E\u003C/div\u003E\u003Cdiv class=\u0022absolute top-1/2 left-1/2 h-[420px] w-[420px] sm:h-[620px] sm:w-[620px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgba(176,137,104,0.3)_0%,rgba(93,75,61,0.18)_42%,transparent_72%)] blur-3xl\u0022\u003E\u003C/div\u003E\u003Csvg viewBox=\u00220 0 600 600\u0022 aria-hidden=\u0022true\u0022 class=\u0022absolute top-1/2 left-1/2 h-[360px] w-[360px] sm:h-[580px] sm:w-[580px] -translate-x-1/2 -translate-y-1/2 opacity-30\u0022\u003E\u003Ccircle cx=\u0022300\u0022 cy=\u0022300\u0022 r=\u0022245\u0022 fill=\u0022none\u0022 stroke=\u0022#B08968\u0022 stroke-width=\u00221\u0022 stroke-dasharray=\u00226 12\u0022\u003E\u003C/circle\u003E\u003Ccircle cx=\u0022300\u0022 cy=\u0022300\u0022 r=\u0022195\u0022 fill=\u0022none\u0022 stroke=\u0022#8D6847\u0022 stroke-width=\u00221\u0022\u003E\u003C/circle\u003E\u003C/svg\u003E\u003Csvg viewBox=\u00220 0 600 600\u0022 aria-hidden=\u0022true\u0022 class=\u0022absolute top-1/2 left-1/2 h-[290px] w-[290px] sm:h-[460px] sm:w-[460px] -translate-x-1/2 -translate-y-1/2 opacity-25\u0022\u003E\u003Ccircle cx=\u0022300\u0022 cy=\u0022300\u0022 r=\u0022210\u0022 fill=\u0022none\u0022 stroke=\u0022#8D6847\u0022 stroke-width=\u00221\u0022 stroke-dasharray=\u00222 16\u0022\u003E\u003C/circle\u003E\u003C/svg\u003E\u003C/div\u003E\u003Cdiv class=\u0022relative z-10 flex max-w-4xl flex-col items-center\u0022 style=\u0022opacity:0.001\u0022\u003E\u003Cdiv class=\u0022mb-6 flex flex-col items-center gap-3\u0022 style=\u0022opacity:0.001;transform:scale(0.9)\u0022\u003E\u003Cdiv class=\u0022relative h-16 w-16 overflow-hidden rounded-2xl border border-[#B08968]/40 bg-white shadow-[0_8px_24px_-8px_rgba(93,75,61,0.25)]\u0022\u003E\u003Cimg alt=\u0022Vaybik\u0022 loading=\u0022lazy\u0022 decoding=\u0022async\u0022 data-nimg=\u0022fill\u0022 class=\u0022object-cover\u0022 style=\u0022position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent\u0022 sizes=\u002264px\u0022 srcSet=\u0022/_next/image?url=%2Fimages%2Flogo.jpeg\u0026amp;w=16\u0026amp;q=75 16w, /_next/image?url=%2Fimages%2Flogo.jpeg\u0026amp;w=32\u0026amp;q=75 32w, /_next/image?url=%2Fimages%2Flogo.jpeg\u0026amp;w=48\u0026amp;q=75 48w, /_next/image?url=%2Fimages%2Flogo.jpeg\u0026amp;w=64\u0026am\n\u2026[truncated]",
+        "durationMs": 5572
+      }
+    ],
+    "executions": [
+      {
+        "source": "production-build",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "build"
+        ],
+        "cwd": "C:\\Users\\Camal\\Desktop\\Vaybik",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v25.2.0",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "11.6.2",
+        "cleanup": {
+          "RootProcessId": 11928,
+          "Completed": true,
+          "ProcessesObserved": 46,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "tests-pass",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "test"
+        ],
+        "cwd": "C:\\Users\\Camal\\Desktop\\Vaybik",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v25.2.0",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "11.6.2",
+        "cleanup": {
+          "RootProcessId": 11532,
+          "Completed": true,
+          "ProcessesObserved": 8,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "biome-check",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "lint"
+        ],
+        "cwd": "C:\\Users\\Camal\\Desktop\\Vaybik",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v25.2.0",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "11.6.2",
+        "cleanup": {
+          "RootProcessId": 29100,
+          "Completed": true,
+          "ProcessesObserved": 8,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "home-page-responds",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "dev",
+          "--",
+          "--port",
+          "3035"
+        ],
+        "cwd": "C:\\Users\\Camal\\Desktop\\Vaybik",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v25.2.0",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "11.6.2",
+        "cleanup": {
+          "RootProcessId": 28808,
+          "Completed": true,
+          "ProcessesObserved": 12,
+          "ProcessesTerminated": 6,
+          "Failure": null
+        }
+      }
+    ]
+  }
+}
