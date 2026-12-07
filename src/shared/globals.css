@@ -1,0 +1,195 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-syne), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  /* Vaybik White & Light Brown Palette Tokens */
+  --color-vaybik-white: #ffffff;
+  --color-vaybik-cream: #faf7f2;
+  --color-vaybik-linen: #f2e9de;
+  --color-vaybik-latte: #c8a882;
+  --color-vaybik-brown: #b08968;
+  --color-vaybik-brown-deep: #8d6847;
+  --color-vaybik-ink: #231a13;
+  --color-vaybik-mocha: #5d4b3d;
+}
+
+:root {
+  --radius: 0.75rem;
+  --background: #faf7f2;
+  --foreground: #231a13;
+  --card: #ffffff;
+  --card-foreground: #231a13;
+  --popover: #ffffff;
+  --popover-foreground: #231a13;
+  --primary: #b08968;
+  --primary-foreground: #ffffff;
+  --secondary: #f2e9de;
+  --secondary-foreground: #231a13;
+  --muted: #f5efe6;
+  --muted-foreground: #7a6554;
+  --accent: #c8a882;
+  --accent-foreground: #231a13;
+  --destructive: #9c5b3e;
+  --border: rgba(176, 137, 104, 0.28);
+  --input: rgba(176, 137, 104, 0.25);
+  --ring: #b08968;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #faf7f2;
+    color-scheme: light;
+  }
+
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-[#FAF7F2] text-[#231A13] font-sans selection:bg-[#C8A882] selection:text-[#231A13];
+    overflow-x: clip;
+  }
+
+  main {
+    @apply flex-1;
+  }
+}
+
+/* Custom Sleek Light-Brown Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #faf7f2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #dcc4aa 0%, #b08968 50%, #946d4c 100%);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #946d4c;
+}
+
+@layer utilities {
+  .container {
+    @apply max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .font-display {
+    font-family: var(--font-syne), ui-sans-serif, system-ui, sans-serif;
+  }
+
+  .vaybik-glass {
+    background: linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.86) 0%,
+      rgba(248, 242, 234, 0.92) 100%
+    );
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(176, 137, 104, 0.3);
+  }
+
+  .vaybik-card {
+    background: linear-gradient(
+      165deg,
+      rgba(255, 255, 255, 0.98) 0%,
+      rgba(249, 244, 238, 0.96) 100%
+    );
+    border: 1px solid rgba(176, 137, 104, 0.28);
+    box-shadow:
+      0 18px 44px -22px rgba(93, 70, 48, 0.16),
+      inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  }
+
+  .vaybik-glow {
+    box-shadow:
+      0 12px 32px -8px rgba(176, 137, 104, 0.45),
+      0 4px 16px -4px rgba(141, 104, 71, 0.25);
+  }
+
+  .vaybik-glow-subtle {
+    box-shadow: 0 14px 36px -14px rgba(176, 137, 104, 0.35);
+  }
+
+  .vaybik-text-gradient {
+    background: linear-gradient(125deg, #231a13 5%, #7e5a3b 52%, #b88e65 95%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .vaybik-grid-bg {
+    background-image:
+      linear-gradient(to right, rgba(176, 137, 104, 0.11) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(176, 137, 104, 0.11) 1px, transparent 1px);
+    background-size: 56px 56px;
+  }
+}
+
+/* 3D Card Flip Helpers for Memory Mini-Game */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.92);
+    opacity: 0.7;
+  }
+  70% {
+    transform: scale(1.16);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.18);
+    opacity: 0;
+  }
+}
+
+.animate-pulse-ring {
+  animation: pulse-ring 2.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
