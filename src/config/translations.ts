@@ -13,7 +13,7 @@ export const TRANSLATIONS = {
       welcomePrefix: "Добро пожаловать в",
       brandTitle: "Vaybik",
       subtitle:
-        "Уютное пространство для встреч с друзьями: 2 PlayStation-кабинета (VIP и обычный), множество интересных игр, ароматный чай и кофе.",
+        "Уютное пространство для встреч с друзьями: 2 PlayStation-кабинета (VIP и обычный), множество интересных игр, ароматный чай , кофе а так же множество различных блюд и напитков.",
       continueBtn: "Продолжить",
       hints: ["PlayStation VIP", "Обычный PlayStation", "Множество игр"],
       loading: "Подготовка пространства",
@@ -317,7 +317,7 @@ export const TRANSLATIONS = {
       welcomePrefix: "Welcome to",
       brandTitle: "Vaybik",
       subtitle:
-        "A warm gathering space with 2 PlayStation rooms (VIP & Standard), many interesting games, and fresh tea & coffee.",
+        "A warm gathering space with 2 PlayStation rooms (VIP & Standard), many interesting games, and fresh tea & coffee as well as a wide variety of dishes and drinks.",
       continueBtn: "Continue",
       hints: ["PlayStation VIP", "Standard PlayStation", "Many Games"],
       loading: "Preparing Sanctuary",
@@ -620,7 +620,7 @@ export const TRANSLATIONS = {
       welcomePrefix: "Xoş gəlmisiniz —",
       brandTitle: "Vaybik",
       subtitle:
-        "Dostlarla görüş üçün səmimi məkan: 2 PlayStation kabineti (VIP və standart), çoxlu maraqlı oyun, təzə çay və qəhvə.",
+        "Dostlarla görüş üçün səmimi məkan: 2 PlayStation kabineti (VIP və standart), çoxlu maraqlı oyun, təzə çay, qəhvə həmçinin müxtəlif növ yemək və içkilər.",
       continueBtn: "Davam et",
       hints: ["PlayStation VIP", "Standart PlayStation", "Çoxlu oyun"],
       loading: "Məkan hazırlanır",
