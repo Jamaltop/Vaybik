@@ -3,7 +3,7 @@
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowRight, Sparkles } from "lucide-react";
 import Image from "next/image";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef } from "react";
 import { useLanguage } from "@/context/language-context";
 
 interface WelcomeIntroProps {
@@ -23,27 +23,30 @@ interface Ember {
 
 export function WelcomeIntro({ isOpen, onContinue }: WelcomeIntroProps) {
   const { t } = useLanguage();
-  const [isExiting, setIsExiting] = useState(false);
-  const [loadProgress, setLoadProgress] = useState(0);
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
+  const barRef = useRef<HTMLDivElement | null>(null);
+  const labelRef = useRef<HTMLSpanElement | null>(null);
   const pointerRef = useRef({ x: -9999, y: -9999 });
 
-  // Reset exit state & animate the sleek sanctuary calibration sweep
+  // Calibration sweep writes the bar directly so it does not re-render the overlay
   useEffect(() => {
     if (!isOpen) return;
-    setIsExiting(false);
-    setLoadProgress(0);
 
     const start = performance.now();
     const duration = 750;
     let raf = 0;
 
+    const paint = (pct: number) => {
+      if (barRef.current) barRef.current.style.width = `${pct}%`;
+      if (labelRef.current) labelRef.current.textContent = `${pct}%`;
+    };
+
+    paint(0);
+
     const animateLoad = (now: number) => {
       const p = Math.min((now - start) / duration, 1);
-      setLoadProgress(Math.round(p * 100));
-      if (p < 1) {
-        raf = requestAnimationFrame(animateLoad);
-      }
+      paint(Math.round(p * 100));
+      if (p < 1) raf = requestAnimationFrame(animateLoad);
     };
 
     raf = requestAnimationFrame(animateLoad);
@@ -120,17 +123,14 @@ export function WelcomeIntro({ isOpen, onContinue }: WelcomeIntroProps) {
         if (p.x < -12) p.x = width + 12;
         if (p.x > width + 12) p.x = -12;
 
-        ctx.save();
         ctx.globalAlpha = p.alpha;
         ctx.fillStyle = p.color;
-        ctx.shadowBlur = 12;
-        ctx.shadowColor = "rgba(176, 137, 104, 0.7)";
         ctx.beginPath();
         ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
         ctx.fill();
-        ctx.restore();
       }
 
+      ctx.globalAlpha = 1;
       raf = requestAnimationFrame(render);
     };
 
@@ -144,11 +144,7 @@ export function WelcomeIntro({ isOpen, onContinue }: WelcomeIntroProps) {
   }, [isOpen]);
 
   const handleEnterSite = () => {
-    if (isExiting) return;
-    setIsExiting(true);
-    window.setTimeout(() => {
-      onContinue();
-    }, 680);
+    onContinue();
   };
 
   return (
@@ -160,11 +156,9 @@ export function WelcomeIntro({ isOpen, onContinue }: WelcomeIntroProps) {
           aria-modal="true"
           aria-label="Welcome to Vaybik"
           initial={{ opacity: 1 }}
-          animate={
-            isExiting ? { opacity: 0, scale: 1.06 } : { opacity: 1, scale: 1 }
-          }
+          animate={{ opacity: 1, scale: 1 }}
           exit={{ opacity: 0 }}
-          transition={{ duration: 0.72, ease: [0.76, 0, 0.24, 1] }}
+          transition={{ duration: 0.32, ease: [0.22, 1, 0.36, 1] }}
           className="fixed inset-0 z-[100] flex min-h-dvh flex-col items-center justify-center overflow-hidden bg-[#FAF7F2] px-6 text-center"
         >
           {/* Particle Canvas */}
@@ -189,7 +183,7 @@ export function WelcomeIntro({ isOpen, onContinue }: WelcomeIntroProps) {
                 repeat: Number.POSITIVE_INFINITY,
                 ease: "easeInOut",
               }}
-              className="absolute top-1/2 left-1/2 h-[420px] w-[420px] sm:h-[620px] sm:w-[620px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgba(176,137,104,0.3)_0%,rgba(93,75,61,0.18)_42%,transparent_72%)] blur-3xl"
+              className="absolute top-1/2 left-1/2 h-[420px] w-[420px] sm:h-[620px] sm:w-[620px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgba(176,137,104,0.3)_0%,rgba(93,75,61,0.18)_42%,transparent_72%)] sm:blur-3xl"
             />
 
             {/* Orbital Geometric Rings */}
@@ -249,11 +243,7 @@ export function WelcomeIntro({ isOpen, onContinue }: WelcomeIntroProps) {
           {/* Unified Cinematic Entrance */}
           <motion.div
             initial={{ opacity: 0 }}
-            animate={
-              isExiting
-                ? { opacity: 0, y: -32, scale: 0.96 }
-                : { opacity: 1, y: 0, scale: 1 }
-            }
+            animate={{ opacity: 1, y: 0, scale: 1 }}
             transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
             className="relative z-10 flex max-w-4xl flex-col items-center"
           >
@@ -277,12 +267,15 @@ export function WelcomeIntro({ isOpen, onContinue }: WelcomeIntroProps) {
               <div className="flex w-48 items-center gap-2">
                 <div className="h-0.5 flex-1 overflow-hidden rounded-full bg-[#E4D7C8]">
                   <div
-                    className="h-full rounded-full bg-gradient-to-r from-[#8D6847] via-[#B08968] to-[#C8A882] transition-[width] duration-75"
-                    style={{ width: `${loadProgress}%` }}
+                    ref={barRef}
+                    className="h-full w-0 rounded-full bg-gradient-to-r from-[#8D6847] via-[#B08968] to-[#C8A882]"
                   />
                 </div>
-                <span className="font-mono text-[10px] text-[#7A6554] tabular-nums">
-                  {loadProgress}%
+                <span
+                  ref={labelRef}
+                  className="font-mono text-[10px] text-[#7A6554] tabular-nums"
+                >
+                  0%
                 </span>
               </div>
             </motion.div>

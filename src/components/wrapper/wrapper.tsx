@@ -13,7 +13,6 @@ import { LanguageProvider } from "@/context/language-context";
 
 export default function Wrapper({ children }: { children: React.ReactNode }) {
   const [showIntro, setShowIntro] = useState(true);
-  const [hasEnteredOnce, setHasEnteredOnce] = useState(false);
 
   // Lock page scrolling while the full-screen Welcome Intro is active
   useEffect(() => {
@@ -29,7 +28,6 @@ export default function Wrapper({ children }: { children: React.ReactNode }) {
 
   const handleContinue = () => {
     setShowIntro(false);
-    setHasEnteredOnce(true);
   };
 
   const handleReplayIntro = () => {
@@ -57,11 +55,11 @@ export default function Wrapper({ children }: { children: React.ReactNode }) {
           initial={false}
           animate={
             showIntro
-              ? { opacity: 0.12, scale: 0.965, filter: "blur(6px)" }
-              : { opacity: 1, scale: 1, filter: "blur(0px)" }
+              ? { opacity: 0.35, scale: 0.985 }
+              : { opacity: 1, scale: 1 }
           }
           transition={{
-            duration: hasEnteredOnce ? 0.78 : 0.4,
+            duration: 0.35,
             ease: [0.22, 1, 0.36, 1],
           }}
           className={

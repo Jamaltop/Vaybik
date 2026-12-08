@@ -330,7 +330,7 @@ export function TicTacToeGame() {
                 className={cn(
                   "relative flex aspect-square items-center justify-center rounded-2xl border transition-all duration-200",
                   isWinningCell
-                    ? "border-[#B08968] bg-gradient-to-br from-[#5D4B3D] to-[#8D6847]/80 shadow-[0_0_28px_-4px_rgba(141,104,71,0.55)]"
+                    ? "border-[#B08968] bg-gradient-to-br from-[#5D4B3D] to-[#8D6847]/80 md:shadow-[0_0_28px_-4px_rgba(141,104,71,0.55)]"
                     : cell
                       ? "border-[#B08968]/35 bg-[#30241A]"
                       : "border-[#B08968]/25 bg-[#111111] hover:border-[#8D6847]/70 hover:bg-[#30241A] cursor-pointer",

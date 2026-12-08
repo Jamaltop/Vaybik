@@ -117,7 +117,7 @@ export function MiniGamesSection() {
           <div className="relative overflow-hidden rounded-3xl border border-[#B08968]/35 bg-[#231A13] p-6 shadow-[0_22px_55px_-24px_rgba(35,26,19,0.45)] sm:p-10">
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute -top-28 -right-28 h-72 w-72 rounded-full bg-[#B08968]/15 blur-3xl"
+              className="pointer-events-none absolute -top-28 -right-28 h-72 w-72 rounded-full bg-[radial-gradient(circle,rgba(176,137,104,0.22),transparent_70%)] md:bg-[#B08968]/15 md:blur-3xl"
             />
             <AnimatePresence mode="wait">
               <motion.div

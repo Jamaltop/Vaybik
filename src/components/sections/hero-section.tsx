@@ -26,7 +26,7 @@ export function HeroSection() {
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 overflow-hidden"
       >
-        <div className="absolute top-16 left-1/2 h-[420px] w-[720px] -translate-x-1/2 rounded-full bg-[radial-gradient(ellipse_at_center,rgba(200,168,130,0.28)_0%,rgba(176,137,104,0.12)_48%,transparent_75%)] blur-3xl" />
+        <div className="absolute top-16 left-1/2 h-[420px] w-[720px] -translate-x-1/2 rounded-full bg-[radial-gradient(ellipse_at_center,rgba(200,168,130,0.28)_0%,rgba(176,137,104,0.12)_48%,transparent_75%)] md:blur-3xl" />
 
         {/* Subtle Floating Geometric Rings */}
         <motion.div
