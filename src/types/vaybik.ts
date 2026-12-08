@@ -43,7 +43,7 @@ export interface GalleryItem {
 
 export interface StatItem {
   id: string;
-  value: number;
+  value: number | Record<Locale, string>;
   suffix: string;
 }
 

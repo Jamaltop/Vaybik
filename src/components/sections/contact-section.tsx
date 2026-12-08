@@ -6,6 +6,7 @@ import {
   Instagram,
   Mail,
   MapPin,
+  Music,
   Navigation,
   Phone,
   Send,
@@ -188,6 +189,27 @@ export function ContactSection() {
                     </p>
                     <p className="text-sm font-semibold text-[#231A13]">
                       {SITE_CONFIG.contact.instagramHandle}
+                    </p>
+                  </div>
+                </div>
+                <span className="font-mono text-xs text-[#8D6847] transition-transform group-hover:translate-x-1">
+                  ↗
+                </span>
+              </a>
+              <a
+                href={SITE_CONFIG.contact.tiktokUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group flex items-center justify-between rounded-2xl border border-[#B08968]/35 bg-white px-5 py-4 transition-all hover:border-[#8D6847] hover:bg-[#F2E9DE]"
+              >
+                <div className="flex items-center gap-3">
+                  <Music className="h-5 w-5 text-[#8D6847]" />
+                  <div>
+                    <p className="text-xs font-mono text-[#7A6554] uppercase">
+                      TikTok
+                    </p>
+                    <p className="text-sm font-semibold text-[#231A13]">
+                      {SITE_CONFIG.contact.tiktokHandle}
                     </p>
                   </div>
                 </div>

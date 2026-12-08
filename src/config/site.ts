@@ -10,9 +10,9 @@ export const SITE_CONFIG = {
     name: "Vaybik",
     logoUrl: "/images/logo.jpeg",
     openHours: {
-      ru: "Ежедневно • 12:00 – 04:00",
-      en: "Daily • 12:00 – 04:00",
-      az: "Hər gün • 12:00 – 04:00",
+      ru: "Ежедневно • 12:00 – 00:00",
+      en: "Daily • 12:00 – 00:00",
+      az: "Hər gün • 12:00 – 00:00",
     },
   },
   navLinks: [
@@ -55,6 +55,8 @@ export const SITE_CONFIG = {
     instagramHandle: "@vaybik_baku",
     instagramUrl:
       "https://www.instagram.com/vaybik_baku?evlk=MW9teGY3Z3hram9qeA%3D%3D&utm_source=qr",
+    tiktokHandle: "@vaybik_baku",
+    tiktokUrl: "https://www.tiktok.com/@vaybik_baku?_r=1&_t=ZS-9C3BJg92KI8",
   },
   developer: {
     name: "Camal Aliyev",
@@ -65,7 +67,11 @@ export const SITE_CONFIG = {
 export const ABOUT_STATS: StatItem[] = [
   { id: "visitors", value: 12400, suffix: "+" },
   { id: "psRooms", value: 2, suffix: "" },
-  { id: "companyGames", value: 9, suffix: "" },
+  {
+    id: "companyGames",
+    value: { ru: "Множество", en: "Many", az: "Çoxlu" },
+    suffix: "",
+  },
   { id: "community", value: 4800, suffix: "+" },
 ];
 
@@ -131,7 +137,7 @@ export const ACTIVITIES: ActivityItem[] = [
       en: ["Cozy Setup", "FIFA / UFC / MK", "Great for 2–4"],
       az: ["Rahat zona", "FIFA / UFC / MK", "2–4 nəfərlik"],
     },
-    defaultImage: "/images/about-vaybik.jpg",
+    defaultImage: "/images/psfoto1.jpeg",
     illustration: "ps-standard",
     photoFilenameHint: "ps-standard.jpeg",
     matchTokens: ["psstandard", "playstationstandard", "standardcabin"],
@@ -464,8 +470,8 @@ export const GALLERY_ITEMS: GalleryItem[] = [
       az: "Stolüstü oyunlar",
     },
     description: {
-      ru: "9 хитовых игр для компании: UNO, Мафия, Лото, Монополия, Домино, Шахматы и многое другое.",
-      en: "9 crowd-favorite company games including UNO, Mafia, Lotto, Monopoly, Domino, Chess, and more.",
+      ru: "Множество интересных игр для компании: UNO, Мафия, Лото, Монополия, Домино, Шахматы и многое другое.",
+      en: "Many interesting games for friends, including UNO, Mafia, Lotto, Monopoly, Domino, Chess, and more.",
       az: "UNO, Mafiya, Loto, Monopoliya, Domino, Şahmat və digər məşhur şirkət oyunları.",
     },
     image: "/images/gallery-boardgames-shelf.jpg",
@@ -496,9 +502,9 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     id: "gal-ps-standard",
     category: "playstation",
     title: {
-      ru: "Основной лаунж и кабинеты",
-      en: "Main Lounge & Standard Cabin",
-      az: "Əsas zal və Standart otaq",
+      ru: "Обычный PlayStation-кабинет",
+      en: "Standard PlayStation Cabin",
+      az: "Standart PlayStation otağı",
     },
     zone: {
       ru: "Интерьер",
@@ -506,11 +512,11 @@ export const GALLERY_ITEMS: GalleryItem[] = [
       az: "İnteryer",
     },
     description: {
-      ru: "Уютная планировка с диванами для настольных игр и стандартной PlayStation-зоной.",
-      en: "Inviting seating areas arranged for relaxed tabletop rounds and our standard PlayStation cabin.",
-      az: "Stolüstü oyunlar və standart PlayStation zonası üçün rahat interyer.",
+      ru: "Фото обычного PlayStation-кабинета Vaybik.",
+      en: "A look inside Vaybik's standard PlayStation cabin.",
+      az: "Vaybik-in standart PlayStation otağından görüntü.",
     },
-    image: "/images/about-vaybik.jpg",
+    image: "/images/psfoto2.jpeg",
     aspect: "standard",
   },
   {

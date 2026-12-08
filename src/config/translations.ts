@@ -13,9 +13,9 @@ export const TRANSLATIONS = {
       welcomePrefix: "Добро пожаловать в",
       brandTitle: "Vaybik",
       subtitle:
-        "Уютное пространство для встреч с друзьями: 2 PlayStation-кабинета (VIP и обычный), 9 лучших игр для компании, ароматный чай и кофе.",
+        "Уютное пространство для встреч с друзьями: 2 PlayStation-кабинета (VIP и обычный), множество интересных игр, ароматный чай и кофе.",
       continueBtn: "Продолжить",
-      hints: ["PlayStation VIP", "Обычный PlayStation", "9 игр для компании"],
+      hints: ["PlayStation VIP", "Обычный PlayStation", "Множество игр"],
       loading: "Подготовка пространства",
     },
     nav: {
@@ -29,22 +29,22 @@ export const TRANSLATIONS = {
       headlineLine2: "превращаются в",
       headlineAccent: "живую игру.",
       description:
-        "Добро пожаловать в Vaybik — стильное светлое антикафе, где вы платите только за время. Отдыхайте с друзьями в приватном VIP или уютном обычном PlayStation-кабинете и выбирайте из 9 хитовых настольных игр для компании.",
+        "Добро пожаловать в Vaybik — стильное светлое антикафе, где вы платите за время пребывания, а закуски и напитки оплачиваются отдельно. Отдыхайте с друзьями в VIP или обычном PlayStation-кабинете и выбирайте из множества интересных настольных игр.",
       ctaExplore: "О Vaybik",
       ctaGames: "Смотреть игры",
-      val1Title: "Оплата только за время",
-      val1Sub: "Никаких скрытых счетов",
+      val1Title: "Оплата за время, закуски и напитки",
+      val1Sub: "Игры и приставки уже включены",
       val2Title: "2 PlayStation кабинета",
       val2Sub: "1 VIP-кабинет и 1 обычный",
-      val3Title: "9 игр для компании",
+      val3Title: "Множество интересных игр",
       val3Sub: "UNO, Мафия, Монополия и др.",
       cardTag: "Vaybik Anticafe",
       cardBadge: "2 PS кабинета",
       cardTitle: "VIP и Стандартный Зал",
-      cardSub: "PlayStation кабинеты • 9 игр для компании",
+      cardSub: "PlayStation кабинеты • Множество интересных игр",
       cardBtn: "Мини-игры",
       satTopEyebrow: "Игры в компании",
-      satTopValue: "9 хитов",
+      satTopValue: "Множество игр",
       satBottomEyebrow: "Тёплый формат",
       satBottomValue: "Чай, кофе и уют",
     },
@@ -52,26 +52,26 @@ export const TRANSLATIONS = {
       eyebrow: "О нас",
       headingMain: "Не просто кафе.",
       headingAccent: "Уютное антикафе.",
-      lead: "Формат антикафе дарит полную свободу: вы платите только за проведённое время, а игры, приставки и тёплая атмосфера уже включены.",
+      lead: "В антикафе вы оплачиваете проведённое время, а закуски и напитки — отдельно. Игры и приставки уже включены.",
       imgEyebrow: "Фирменная атмосфера",
       imgTitle: "PlayStation кабинеты и уютные столики",
-      imgPill: "Платите только за время",
+      imgPill: "Время + закуски и напитки",
       cardTitle: "Что делает Vaybik особенным",
       cardBody:
-        "Мы создали светлое и уютное пространство для живого общения: два комфортных PlayStation-кабинета — отдельный VIP и обычный — а также 9 игр для весёлой компании за одним столом.",
+        "Мы создали светлое и уютное пространство для живого общения: два комфортных PlayStation-кабинета — отдельный VIP и обычный — и множество интересных игр для весёлой компании за одним столом.",
       checklist: [
         "1 VIP PlayStation кабинет",
         "1 обычный PlayStation кабинет",
-        "9 лучших настольных игр для компании",
+        "Множество интересных настольных игр",
         "Уютная светлая атмосфера",
         "Свежий чай, кофе и угощения",
         "Без спешки и минимального чека",
       ],
       pillars: [
         {
-          title: "Оплата только за время",
+          title: "Оплата за время, закуски и напитки",
           description:
-            "Забудьте о доплатах за каждую партию. Ваше время в Vaybik открывает доступ ко всем настольным играм и уютным зонам.",
+            "Вы оплачиваете время пребывания, а закуски и напитки — отдельно. Настольные игры и приставки уже включены.",
         },
         {
           title: "2 PlayStation кабинета",
@@ -79,7 +79,7 @@ export const TRANSLATIONS = {
             "Выбирайте формат под настроение: приватный VIP-кабинет с максимальным комфортом или уютный обычный кабинет.",
         },
         {
-          title: "9 игр для компании",
+          title: "Множество интересных игр",
           description:
             "UNO Marvel Avengers, Мафия, Лото, Connect 4, Крокодильчик, X-Buzzer, Домино, Монополия и Шахматы — всё под рукой.",
         },
@@ -99,7 +99,7 @@ export const TRANSLATIONS = {
           detail: "1 приватный VIP и 1 обычный кабинет",
         },
         companyGames: {
-          label: "Игр в компании",
+          label: "Интересных игр",
           detail: "От UNO и Мафии до Шахмат и Монополии",
         },
         community: {
@@ -111,7 +111,7 @@ export const TRANSLATIONS = {
     activities: {
       eyebrow: "Игры и кабинеты",
       headingMain: "2 Кабинета и",
-      headingAccent: "9 Игр в Компании",
+      headingAccent: "Множество интересных игр",
       lead: "Нажмите на фото любой игры или кабинета, чтобы увеличить его и рассмотреть в деталях.",
       filters: {
         all: "Все (11)",
@@ -303,7 +303,7 @@ export const TRANSLATIONS = {
     },
     footer: {
       tagline:
-        "Уютное светлое антикафе в Баку: 2 PlayStation-кабинета (VIP и обычный), 9 популярных игр для компании, чай, кофе и тёплая атмосфера.",
+        "Уютное светлое антикафе в Баку: 2 PlayStation-кабинета (VIP и обычный), множество интересных игр, чай, кофе и тёплая атмосфера.",
       quickLinksTitle: "Навигация",
       playLink: "Мини-игры на сайте",
       contactTitle: "Контакты и соцсети",
@@ -317,9 +317,9 @@ export const TRANSLATIONS = {
       welcomePrefix: "Welcome to",
       brandTitle: "Vaybik",
       subtitle:
-        "A warm white-and-latte gathering space with 2 PlayStation rooms (VIP & Standard), 9 iconic company board games, and craft tea & coffee.",
+        "A warm gathering space with 2 PlayStation rooms (VIP & Standard), many interesting games, and fresh tea & coffee.",
       continueBtn: "Continue",
-      hints: ["PlayStation VIP", "Standard PlayStation", "9 Company Games"],
+      hints: ["PlayStation VIP", "Standard PlayStation", "Many Games"],
       loading: "Preparing Sanctuary",
     },
     nav: {
@@ -333,22 +333,22 @@ export const TRANSLATIONS = {
       headlineLine2: "Turn Into",
       headlineAccent: "Pure Play.",
       description:
-        "Welcome to Vaybik — a warm, modern anti-cafe where you pay only for time. Relax with friends inside our private VIP or cozy standard PlayStation cabin and enjoy 9 curated group board games.",
+        "Welcome to Vaybik — a warm, modern anti-cafe where you pay for your time, while snacks and drinks are charged separately. Relax with friends in a VIP or standard PlayStation cabin and enjoy many interesting board games.",
       ctaExplore: "Explore Vaybik",
       ctaGames: "Discover Our Games",
-      val1Title: "Time-Only Pass",
-      val1Sub: "Zero hidden menu bills",
+      val1Title: "Pay for Time, Snacks & Drinks",
+      val1Sub: "Games & consoles are included",
       val2Title: "2 PlayStation Rooms",
       val2Sub: "1 VIP Cabin & 1 Standard Room",
-      val3Title: "9 Company Games",
+      val3Title: "Many Interesting Games",
       val3Sub: "UNO, Mafia, Monopoly & more",
       cardTag: "Vaybik Anticafe",
       cardBadge: "2 PS Cabins",
       cardTitle: "VIP & Standard Lounge",
-      cardSub: "PlayStation Rooms • 9 Group Games",
+      cardSub: "PlayStation Rooms • Many Interesting Games",
       cardBtn: "Mini-Games",
       satTopEyebrow: "Group Collection",
-      satTopValue: "9 Crowd Hits",
+      satTopValue: "Many Games",
       satBottomEyebrow: "Warm Hospitality",
       satBottomValue: "Tea, Coffee & Comfort",
     },
@@ -356,26 +356,26 @@ export const TRANSLATIONS = {
       eyebrow: "About Us",
       headingMain: "Not Just a Cafe.",
       headingAccent: "A Cozy Anti-Cafe.",
-      lead: "An anti-cafe gives you effortless freedom: pay solely for the time you spend inside while consoles, board games, and comfort are already included.",
+      lead: "At our anti-cafe, you pay for your time, while snacks and drinks are charged separately. Games and consoles are included.",
       imgEyebrow: "Signature Sanctuary",
       imgTitle: "PlayStation Cabins & Cozy Tables",
-      imgPill: "Pay Only For Time",
+      imgPill: "Time + Snacks & Drinks",
       cardTitle: "What Makes Vaybik Special",
       cardBody:
-        "We created a bright, inviting place for friends to connect: two dedicated PlayStation rooms — one private VIP suite and one cozy standard room — alongside nine party and strategy games.",
+        "We created a bright, inviting place for friends to connect: two dedicated PlayStation rooms — one private VIP suite and one cozy standard room — alongside many interesting games.",
       checklist: [
         "1 Private VIP PlayStation cabin",
         "1 Cozy Standard PlayStation cabin",
-        "9 curated company games",
+        "Many interesting games",
         "Bright white & warm latte interior",
         "Fresh craft tea, coffee & treats",
         "Zero rush, zero minimum spend",
       ],
       pillars: [
         {
-          title: "Pay Only For Time",
+          title: "Pay for Time, Snacks & Drinks",
           description:
-            "Forget paying per round or game. Your entry clock unlocks our entire tabletop shelf and cozy social spaces.",
+            "You pay for your time, while snacks and drinks are charged separately. Board games and consoles are included.",
         },
         {
           title: "2 PlayStation Cabins",
@@ -383,7 +383,7 @@ export const TRANSLATIONS = {
             "Choose the atmosphere that fits your crew: an enclosed private VIP room or a relaxed standard PlayStation cabin.",
         },
         {
-          title: "9 Company Games",
+          title: "Many Interesting Games",
           description:
             "UNO Marvel Avengers, Mafia, Lotto, Connect 4, Crocodile Dentist, X-Buzzer, Domino, Monopoly, and Chess ready on table.",
         },
@@ -403,7 +403,7 @@ export const TRANSLATIONS = {
           detail: "1 Private VIP & 1 Standard Room",
         },
         companyGames: {
-          label: "Company Games",
+          label: "Interesting Games",
           detail: "From UNO & Mafia to Chess & Monopoly",
         },
         community: {
@@ -415,7 +415,7 @@ export const TRANSLATIONS = {
     activities: {
       eyebrow: "Games & Cabins",
       headingMain: "2 PS Cabins &",
-      headingAccent: "9 Company Games",
+      headingAccent: "Many Interesting Games",
       lead: "Click any game or cabin photo to enlarge and inspect it up close.",
       filters: {
         all: "All (11)",
@@ -606,7 +606,7 @@ export const TRANSLATIONS = {
     },
     footer: {
       tagline:
-        "A warm modern anti-cafe in Baku featuring 2 PlayStation cabins (VIP & Standard), 9 beloved company games, specialty tea, and craft coffee.",
+        "A warm modern anti-cafe in Baku featuring 2 PlayStation cabins (VIP & Standard), many interesting games, specialty tea, and craft coffee.",
       quickLinksTitle: "Quick Links",
       playLink: "Play While You're Here",
       contactTitle: "Contact & Social",
@@ -620,9 +620,9 @@ export const TRANSLATIONS = {
       welcomePrefix: "Xoş gəlmisiniz —",
       brandTitle: "Vaybik",
       subtitle:
-        "Dostlarla görüş üçün səmimi məkan: 2 PlayStation kabineti (VIP və standart), 9 seçilmiş şirkət oyunu, təzə çay və qəhvə.",
+        "Dostlarla görüş üçün səmimi məkan: 2 PlayStation kabineti (VIP və standart), çoxlu maraqlı oyun, təzə çay və qəhvə.",
       continueBtn: "Davam et",
-      hints: ["PlayStation VIP", "Standart PlayStation", "9 Şirkət Oyunu"],
+      hints: ["PlayStation VIP", "Standart PlayStation", "Çoxlu oyun"],
       loading: "Məkan hazırlanır",
     },
     nav: {
@@ -636,22 +636,22 @@ export const TRANSLATIONS = {
       headlineLine2: "canlı oyuna",
       headlineAccent: "çevrildiyi yer.",
       description:
-        "Vaybik-ə xoş gəlmisiniz — yalnız vaxtınıza görə ödəniş etdiyiniz işıqlı və rahat antikafe. Dostlarınızla VIP və ya standart PlayStation otağında istirahət edin və 9 sevilən masaüstü şirkət oyunundan birini seçin.",
+        "Vaybik-ə xoş gəlmisiniz — vaxtınıza görə ödəniş etdiyiniz, qəlyanaltı və içkilərin isə ayrıca hesablandığı işıqlı və rahat antikafe. Dostlarınızla VIP və ya standart PlayStation otağında istirahət edin və çoxlu maraqlı stolüstü oyundan zövq alın.",
       ctaExplore: "Vaybik haqqında",
       ctaGames: "Oyunlara bax",
-      val1Title: "Yalnız vaxt ödənişi",
-      val1Sub: "Gizli hesab yoxdur",
+      val1Title: "Vaxt, qəlyanaltı və içkilər üçün ödəniş",
+      val1Sub: "Oyunlar və konsollar daxildir",
       val2Title: "2 PlayStation otağı",
       val2Sub: "1 VIP və 1 Standart kabinet",
-      val3Title: "9 Şirkət Oyunu",
+      val3Title: "Çoxlu maraqlı oyunlar",
       val3Sub: "UNO, Mafiya, Monopoliya və s.",
       cardTag: "Vaybik Anticafe",
       cardBadge: "2 PS otağı",
       cardTitle: "VIP və Standart Zal",
-      cardSub: "PlayStation otaqları • 9 Şirkət Oyunu",
+      cardSub: "PlayStation otaqları • Çoxlu maraqlı oyunlar",
       cardBtn: "Mini-oyunlar",
       satTopEyebrow: "Şirkət oyunları",
-      satTopValue: "9 populyar oyun",
+      satTopValue: "Çoxlu oyun",
       satBottomEyebrow: "Səmimi atmosfer",
       satBottomValue: "Çay, qəhvə və rahatlıq",
     },
@@ -659,26 +659,26 @@ export const TRANSLATIONS = {
       eyebrow: "Haqqımızda",
       headingMain: "Sadəcə kafe deyil.",
       headingAccent: "Rahat antikafe.",
-      lead: "Antikafe formatı tam sərbəstlik verir: yalnız burada keçirdiyiniz vaxta görə ödəniş edirsiniz — oyunlar və konsollar artıq daxildir.",
+      lead: "Antikafedə keçirdiyiniz vaxta görə ödəniş edirsiniz, qəlyanaltı və içkilər isə ayrıca hesablanır. Oyunlar və konsollar qiymətə daxildir.",
       imgEyebrow: "Xüsusi atmosfer",
       imgTitle: "PlayStation kabinetləri və rahat masalar",
-      imgPill: "Yalnız vaxta görə ödə",
+      imgPill: "Vaxt + qəlyanaltı və içkilər",
       cardTitle: "Vaybik-i fərqli edən nədir",
       cardBody:
-        "Biz canlı ünsiyyət üçün işıqlı və zövqlü istirahət məkanı yaratdıq: biri qapalı VIP, digəri rahat standart olmaqla 2 PlayStation otağı və dost məclisləri üçün 9 seçilmiş stolüstü oyun sizi gözləyir.",
+        "Biz canlı ünsiyyət üçün işıqlı və zövqlü istirahət məkanı yaratdıq: biri qapalı VIP, digəri rahat standart olmaqla 2 PlayStation otağı və dost məclisləri üçün çoxlu maraqlı stolüstü oyun sizi gözləyir.",
       checklist: [
         "1 qapalı VIP PlayStation kabineti",
         "1 rahat Standart PlayStation otağı",
-        "9 seçilmiş şirkət oyunu",
+        "Çoxlu maraqlı stolüstü oyun",
         "İşıqlı və səmimi interyer",
         "Təzə çay, qəhvə və şirniyyatlar",
         "Tələsmədən və əlavə ödənişsiz",
       ],
       pillars: [
         {
-          title: "Yalnız vaxta görə ödəniş",
+          title: "Vaxt, qəlyanaltı və içkilər üçün ödəniş",
           description:
-            "Hər oyuna görə ayrıca ödəməyi unudun. Vaybik-də keçirdiyiniz vaxt bütün stolüstü oyunlara çıxış açır.",
+            "Burada keçirdiyiniz vaxta, qəlyanaltı və içkilərə görə ödəniş edirsiniz. Stolüstü oyunlar və konsollar qiymətə daxildir.",
         },
         {
           title: "2 PlayStation Kabineti",
@@ -686,7 +686,7 @@ export const TRANSLATIONS = {
             "Əhvalınıza uyğun otağı seçin: tam məxfiliklə VIP kabinet və ya rahat standart PlayStation zonası.",
         },
         {
-          title: "9 Şirkət Oyunu",
+          title: "Çoxlu maraqlı oyunlar",
           description:
             "UNO Marvel Avengers, Mafiya, Loto, Connect 4, Timsah dişi, X-Buzzer, Domino, Monopoliya və Şahmat.",
         },
@@ -706,7 +706,7 @@ export const TRANSLATIONS = {
           detail: "1 VIP kabinet və 1 Standart otaq",
         },
         companyGames: {
-          label: "Şirkət Oyunu",
+          label: "Maraqlı oyunlar",
           detail: "UNO və Mafiyadan Şahmata qədər",
         },
         community: {
@@ -718,7 +718,7 @@ export const TRANSLATIONS = {
     activities: {
       eyebrow: "Oyunlar və Kabinetlər",
       headingMain: "2 Kabinet və",
-      headingAccent: "9 Şirkət Oyunu",
+      headingAccent: "Çoxlu maraqlı oyunlar",
       lead: "Şəkli böyüdüb yaxından baxmaq üçün istənilən oyun və ya otaq fotosuna klikləyin.",
       filters: {
         all: "Hamısı (11)",
@@ -909,7 +909,7 @@ export const TRANSLATIONS = {
     },
     footer: {
       tagline:
-        "Bakıda işıqlı və səmimi antikafe: 2 PlayStation otağı (VIP və standart), 9 məşhur şirkət oyunu, təzə çay və qəhvə.",
+        "Bakıda işıqlı və səmimi antikafe: 2 PlayStation otağı (VIP və standart), çoxlu maraqlı oyun, təzə çay və qəhvə.",
       quickLinksTitle: "Keçidlər",
       playLink: "Saytdakı mini-oyunlar",
       contactTitle: "Əlaqə və Sosial Media",

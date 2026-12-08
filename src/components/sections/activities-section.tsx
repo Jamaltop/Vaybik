@@ -129,6 +129,7 @@ export function ActivitiesSection({
             {filteredActivities.map((activity, idx) => {
               const Icon =
                 activity.category === "playstation" ? Gamepad2 : Dices;
+              const isStandardPlayStation = activity.id === "ps-standard";
               const image =
                 activityImages[activity.id] ?? activity.defaultImage;
               return (
@@ -149,7 +150,24 @@ export function ActivitiesSection({
                   >
                     {/* Visual Header */}
                     <div className="relative aspect-[4/3] overflow-hidden border-b border-[#B08968]/25 bg-[#231A13]">
-                      {image ? (
+                      {isStandardPlayStation ? (
+                        <div className="absolute inset-0 flex">
+                          {["psfoto1.jpeg", "psfoto2.jpeg"].map((photo) => (
+                            <div
+                              key={photo}
+                              className="relative h-full w-1/2 border-r border-[#B08968]/40 last:border-r-0"
+                            >
+                              <Image
+                                src={`/images/${photo}`}
+                                alt={`${activity.title[locale]} ${photo === "psfoto1.jpeg" ? "1" : "2"}`}
+                                fill
+                                sizes="(max-width: 640px) 50vw, (max-width: 1024px) 25vw, 12.5vw"
+                                className="object-cover transition-transform duration-700 group-hover:scale-105"
+                              />
+                            </div>
+                          ))}
+                        </div>
+                      ) : image ? (
                         <Image
                           src={image}
                           alt={activity.title[locale]}
@@ -249,8 +267,25 @@ export function ActivitiesSection({
               </button>
 
               <div className="absolute inset-0">
-                {(activityImages[selectedActivity.id] ??
-                selectedActivity.defaultImage) ? (
+                {selectedActivity.id === "ps-standard" ? (
+                  <div className="absolute inset-0 flex">
+                    {["psfoto1.jpeg", "psfoto2.jpeg"].map((photo) => (
+                      <div
+                        key={photo}
+                        className="relative h-full w-1/2 border-r border-white/20 last:border-r-0"
+                      >
+                        <Image
+                          src={`/images/${photo}`}
+                          alt={`${selectedActivity.title[locale]} ${photo === "psfoto1.jpeg" ? "1" : "2"}`}
+                          fill
+                          sizes="50vw"
+                          className="object-contain"
+                        />
+                      </div>
+                    ))}
+                  </div>
+                ) : (activityImages[selectedActivity.id] ??
+                  selectedActivity.defaultImage) ? (
                   <Image
                     src={
                       activityImages[selectedActivity.id] ??

@@ -24,7 +24,7 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: "Vaybik — PlayStation & Board Game Lounge",
   description:
-    "Vaybik in Baku: two PlayStation rooms, one VIP and one standard, plus nine games for friends.",
+    "Vaybik in Baku: two PlayStation rooms, one VIP and one standard, plus many interesting games for friends.",
   keywords: [
     "Vaybik",
     "anti-cafe",
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Vaybik — PlayStation & Board Game Lounge",
     description:
-      "Relax with friends in a VIP or standard PlayStation room and enjoy nine company games.",
+      "Relax with friends in a VIP or standard PlayStation room and enjoy many interesting games.",
     type: "website",
   },
 };

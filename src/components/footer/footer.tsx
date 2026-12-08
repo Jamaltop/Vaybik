@@ -1,6 +1,6 @@
 "use client";
 
-import { Instagram, Mail, MapPin, Phone } from "lucide-react";
+import { Instagram, Mail, MapPin, Music, Phone } from "lucide-react";
 import { VaybikLogo } from "@/components/ui/vaybik-logo";
 import { SITE_CONFIG } from "@/config/site";
 import { useLanguage } from "@/context/language-context";
@@ -105,6 +105,15 @@ export default function Footer() {
                 className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-[#B08968]/45 bg-white text-[#8D6847] transition-all hover:border-[#8D6847] hover:bg-[#B08968] hover:text-white"
               >
                 <Instagram className="h-4 w-4" />
+              </a>
+              <a
+                href={SITE_CONFIG.contact.tiktokUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Vaybik TikTok"
+                className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-[#B08968]/45 bg-white text-[#8D6847] transition-all hover:border-[#8D6847] hover:bg-[#B08968] hover:text-white"
+              >
+                <Music className="h-4 w-4" />
               </a>
             </div>
           </div>

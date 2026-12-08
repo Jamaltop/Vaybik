@@ -9,6 +9,8 @@ const imageDirectory = fileURLToPath(
 );
 const expectedImages = [
   "logo.jpeg",
+  "psfoto1.jpeg",
+  "psfoto2.jpeg",
   "uno.jpeg",
   "mafia.jpeg",
   "Lotto.jpeg",

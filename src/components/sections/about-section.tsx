@@ -16,7 +16,7 @@ import { useLanguage } from "@/context/language-context";
 const PILLAR_ICONS = [Timer, Sparkles, Flame, ShieldCheck];
 
 export function AboutSection() {
-  const { t } = useLanguage();
+  const { locale, t } = useLanguage();
   const statsCopy = t.about.stats as Record<
     string,
     { label: string; detail: string }
@@ -138,7 +138,11 @@ export function AboutSection() {
                   className="absolute top-0 right-0 h-20 w-20 translate-x-6 -translate-y-6 rounded-full bg-[#C8A882]/30 blur-xl transition-opacity group-hover:opacity-100"
                 />
                 <p className="font-display text-3xl font-extrabold text-[#231A13] sm:text-4xl">
-                  <AnimatedCounter target={stat.value} suffix={stat.suffix} />
+                  {typeof stat.value === "number" ? (
+                    <AnimatedCounter target={stat.value} suffix={stat.suffix} />
+                  ) : (
+                    stat.value[locale]
+                  )}
                 </p>
                 <p className="mt-2 font-mono text-xs font-semibold tracking-[0.16em] text-[#8D6847] uppercase">
                   {statsCopy[stat.id]?.label}

@@ -155,13 +155,34 @@ export function GallerySection() {
                   aria-label={`Open gallery image: ${item.title[locale]}`}
                   className="relative block h-full w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#B08968] cursor-pointer"
                 >
-                  <Image
-                    src={item.image}
-                    alt={item.title[locale]}
-                    fill
-                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 45vw"
-                    className="object-cover transition-transform duration-700 group-hover:scale-105"
-                  />
+                  {item.id === "gal-ps-standard" ? (
+                    <div className="absolute inset-0 flex">
+                      {["psfoto1.jpeg", "psfoto2.jpeg"].map(
+                        (photo, photoIndex) => (
+                          <div
+                            key={photo}
+                            className="relative h-full w-1/2 border-r border-[#B08968]/40 last:border-r-0"
+                          >
+                            <Image
+                              src={`/images/${photo}`}
+                              alt={`${item.title[locale]} ${photoIndex + 1}`}
+                              fill
+                              sizes="(max-width: 640px) 50vw, (max-width: 1024px) 25vw, 22.5vw"
+                              className="object-cover transition-transform duration-700 group-hover:scale-105"
+                            />
+                          </div>
+                        ),
+                      )}
+                    </div>
+                  ) : (
+                    <Image
+                      src={item.image}
+                      alt={item.title[locale]}
+                      fill
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 45vw"
+                      className="object-cover transition-transform duration-700 group-hover:scale-105"
+                    />
+                  )}
 
                   {/* Cinematic Gradient Scrim */}
                   <div className="absolute inset-0 bg-gradient-to-t from-[#080808] via-[#080808]/25 to-transparent opacity-85 transition-opacity duration-300 group-hover:opacity-95" />
@@ -238,13 +259,34 @@ export function GallerySection() {
 
                 {/* Image Viewport */}
                 <div className="relative aspect-[16/10] w-full bg-[#080808]">
-                  <Image
-                    src={activePhoto.image}
-                    alt={activePhoto.title[locale]}
-                    fill
-                    sizes="90vw"
-                    className="object-contain"
-                  />
+                  {activePhoto.id === "gal-ps-standard" ? (
+                    <div className="absolute inset-0 flex">
+                      {["psfoto1.jpeg", "psfoto2.jpeg"].map(
+                        (photo, photoIndex) => (
+                          <div
+                            key={photo}
+                            className="relative h-full w-1/2 border-r border-white/20 last:border-r-0"
+                          >
+                            <Image
+                              src={`/images/${photo}`}
+                              alt={`${activePhoto.title[locale]} ${photoIndex + 1}`}
+                              fill
+                              sizes="45vw"
+                              className="object-contain"
+                            />
+                          </div>
+                        ),
+                      )}
+                    </div>
+                  ) : (
+                    <Image
+                      src={activePhoto.image}
+                      alt={activePhoto.title[locale]}
+                      fill
+                      sizes="90vw"
+                      className="object-contain"
+                    />
+                  )}
 
                   {/* Prev / Next Navigation Buttons */}
                   {visibleItems.length > 1 && (
