@@ -13,7 +13,21 @@ export type ActivityIllustration =
   | "xbuzzer"
   | "domino"
   | "monopoly"
-  | "chess";
+  | "chess"
+  | "whoismostlikelyto"
+  | "whoisit"
+  | "truthordare"
+  | "morskoyboy"
+  | "moopokslingpok"
+  | "krestikinoliki"
+  | "howwelldoyouknowme"
+  | "headbanfquesingword"
+  | "guessaguess"
+  | "findtheimposter"
+  | "dontdoubdit"
+  | "bottlecolormatching"
+  | "danotodrugoe"
+  | "dayotvet";
 
 export interface ActivityItem {
   id: string;

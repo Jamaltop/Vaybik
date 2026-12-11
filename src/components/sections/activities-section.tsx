@@ -201,9 +201,20 @@ export function ActivitiesSection({
                     {/* Body */}
                     <div className="flex flex-1 flex-col p-5">
                       <div className="flex items-start justify-between gap-2">
-                        <h3 className="font-display text-lg font-bold text-[#231A13] transition-colors group-hover:text-[#8D6847]">
-                          {activity.title[locale]}
-                        </h3>
+                        <div>
+                          <h3 className="font-display text-lg font-bold text-[#231A13] transition-colors group-hover:text-[#8D6847]">
+                            {activity.title[locale]}
+                          </h3>
+                          {activity.id === "monopoly" && (
+                            <p className="mt-0.5 text-[10px] leading-tight font-medium text-[#8D6847]">
+                              {locale === "ru"
+                                ? "Есть 3 вида Монополии"
+                                : locale === "az"
+                                  ? "3 növ Monopoliya var"
+                                  : "3 versions available"}
+                            </p>
+                          )}
+                        </div>
                         <ArrowUpRight className="mt-1 h-4 w-4 shrink-0 text-[#8D6847] transition-all duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-[#B08968]" />
                       </div>
                       <p className="mt-2 flex-1 text-xs leading-relaxed text-[#5D4B3D] sm:text-sm">
@@ -317,6 +328,15 @@ export function ActivitiesSection({
                 <h3 className="mt-3 font-display text-xl font-extrabold text-white sm:text-3xl">
                   {selectedActivity.title[locale]}
                 </h3>
+                {selectedActivity.id === "monopoly" && (
+                  <p className="mt-1 text-xs font-medium text-white/70">
+                    {locale === "ru"
+                      ? "Есть 3 вида Монополии"
+                      : locale === "az"
+                        ? "3 növ Monopoliya var"
+                        : "3 versions available"}
+                  </p>
+                )}
                 <p className="mt-2 max-w-3xl text-sm leading-relaxed text-white/85 sm:text-base">
                   {selectedActivity.description[locale]}
                 </p>

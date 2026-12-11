@@ -20,6 +20,20 @@ const expectedImages = [
   "domino.jpeg",
   "Monopoly.jpeg",
   "activity-chess.jpg",
+  "whoismostlikelyto.jpeg",
+  "whoisit.jpeg",
+  "truthordare.jpeg",
+  "morskoyboy.jpeg",
+  "moopokslingpok.jpeg",
+  "krestikinoliki.jpeg",
+  "howwelldoyouknowme.jpeg",
+  "headbanfquesingword.jpeg",
+  "guessaguess.jpeg",
+  "findtheimposter.jpeg",
+  "dontdoubdit.jpeg",
+  "bottlecolormatching.jpeg",
+  "daNoetodruqoe.jpeg",
+  "dayotvet.jpeg",
 ];
 
 test("the logo and game-card image assets are present", () => {
